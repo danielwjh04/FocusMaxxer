@@ -18,3 +18,14 @@ firebase-debug.log
 *service-account*.json
 *firebase-adminsdk*.json
 secrets/
+
+.claude/
+docs/
+*.local.json
+DESIGN_*.md
+CRITIQUE*.md
+NOTES.md
+TODO.md
+.vscode/
+.idea/
+Thumbs.db
